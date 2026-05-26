@@ -1,0 +1,16 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fond noir -->
+  <rect width="512" height="512" fill="#0a0a0a"/>
+
+  <!-- Lettre M en or -->
+  <text
+    x="50%"
+    y="50%"
+    dominant-baseline="central"
+    text-anchor="middle"
+    fill="#FDB927"
+    font-family="Arial, sans-serif"
+    font-weight="bold"
+    font-size="320"
+    style="text-transform: uppercase;">M</text>
+</svg>
